@@ -1,0 +1,3 @@
+a=input()
+res=a.replace(" ","_")
+print(res)
