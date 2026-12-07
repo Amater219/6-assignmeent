@@ -1,0 +1,4 @@
+a=input()
+word=a.split()
+count=len(words)
+print("Words=",count)
