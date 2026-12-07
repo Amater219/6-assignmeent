@@ -1,0 +1,6 @@
+a=input()
+result=""
+for i in a:
+   if not i.isdigit():
+  result+=i
+print(result)
