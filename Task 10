@@ -1,0 +1,7 @@
+a=input()
+res=a.split()
+longest=""
+for i in res:
+    if len(i)>len(longest):
+        longest=i
+print(longest)
